@@ -1,39 +1,82 @@
+```html
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Login</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
 
-    <style>
+<style>
 
-        body{
-            font-family:Arial;
-            display:flex;
-            justify-content:center;
-            align-items:center;
-            height:100vh;
-            background:linear-gradient(
-                135deg,
-                #667eea,
-                #764ba2
-            );
-        }
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
 
-        .card{
-            background:white;
-            padding:40px;
-            border-radius:20px;
-            text-align:center;
-        }
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#eef2ff;
+}
 
-        a{
-            text-decoration:none;
-            background:#4285F4;
-            color:white;
-            padding:15px 25px;
-            border-radius:10px;
-        }
+.card{
+    width:420px;
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
 
-    </style>
+.header{
+    background:linear-gradient(to right,#2563eb,#38bdf8);
+    color:white;
+    padding:50px 30px;
+    text-align:center;
+}
+
+.header h1{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#dbeafe;
+    font-size:16px;
+}
+
+.content{
+    padding:50px 40px;
+    text-align:center;
+}
+
+.google-btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#2563eb;
+    color:white;
+    padding:15px 28px;
+    border-radius:15px;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.google-btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-3px);
+}
+
+.info{
+    margin-top:30px;
+    color:#64748b;
+    font-size:14px;
+}
+
+</style>
 
 </head>
 
@@ -41,15 +84,34 @@
 
 <div class="card">
 
-    <h1>Cloud File Storage</h1>
+<div class="header">
 
-    <br>
+<h1>☁ Cloud File Storage</h1>
 
-    <a href="/login">
-        Login with Google
-    </a>
+<p>
+Secure Cloud Storage using AWS S3
+</p>
+
+</div>
+
+<div class="content">
+
+<a href="/login" class="google-btn">
+
+🔐 Login with Google
+
+</a>
+
+<div class="info">
+
+Fast • Secure • Reliable
+
+</div>
+
+</div>
 
 </div>
 
 </body>
 </html>
+```
